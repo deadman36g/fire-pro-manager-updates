@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in the Manager looks wrong, broke or froze.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing! Reports here are public: please don't add your email or real name.
+        If something broke or froze, attach the help file (Settings > Diagnostics > Save a help file).
+        It already has your Windows name and folder paths removed.
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      placeholder: e.g. Tournaments
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: What did you do?
+      placeholder: e.g. Picked 8 wrestlers and pressed Make the bracket
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Pictures and help file
+      description: Drag pictures (Windows key + Shift + S) and the help file zip into this box.
+  - type: input
+    id: version
+    attributes:
+      label: Manager version
+      description: Shown in Settings > About and credits.
