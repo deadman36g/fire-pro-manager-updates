@@ -5,10 +5,10 @@
   "components": [
     {
       "id": "FireProWrestlingWorldAssistant",
-      "version": "2.6.12",
-      "info_url": "https://github.com/deadman36g/fire-pro-manager-updates/releases/tag/v2.6.12",
-      "download_url": "https://github.com/deadman36g/fire-pro-manager-updates/releases/download/v2.6.12/FireProWrestlingWorldManager-2.6.12-Setup.exe",
-      "sha256": "78f93cdb6550ad5b25673f520ebb9fc259dd14da5e38833e9f483514efbcf620"
+      "version": "2.6.13",
+      "info_url": "https://github.com/deadman36g/fire-pro-manager-updates/releases/tag/v2.6.13",
+      "download_url": "https://github.com/deadman36g/fire-pro-manager-updates/releases/download/v2.6.13/FireProWrestlingWorldManager-2.6.13-Setup.exe",
+      "sha256": "cbca958d7a74fdde08dd34a3387b9d6338ea559fa9a19c944b82f0043f2c6a8b"
     }
   ]
 }
